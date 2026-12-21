@@ -13,34 +13,34 @@
     "test:map-lifecycle": "node --test tests/map-lifecycle.browser.mjs"
   },
   "dependencies": {
-    "@fontsource/barlow": "^5.3.0",
-    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
     "@maplibre/maplibre-gl-leaflet": "^0.1.4",
     "canvas-confetti": "^1.9.4",
     "express": "^5.3.0",
     "leaflet": "^1.9.4",
-    "maplibre-gl": "^6.20.0",
+    "maplibre-gl": "^6.22.0",
     "multer": "^2.5.0",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "qrcode": "^1.5.4",
     "socket.io": "^4.8.4",
     "socket.io-client": "^4.8.4",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
     "@types/canvas-confetti": "^1.9.0",
     "@types/express": "^5.0.6",
     "@types/leaflet": "^1.9.23",
     "@types/multer": "^2.3.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/qrcode": "^1.5.6",
     "@typescript/native": "npm:typescript@~7.0.2",
-    "@vitejs/plugin-vue": "^6.1.1",
-    "playwright": "^1.65.2",
-    "tsx": "^4.23.15",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16",
     "typescript": "npm:@typescript/typescript6@~6.0.2",
-    "vite": "^8.4.1",
-    "vue-tsc": "^3.3.14"
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.3"
   }
 }
